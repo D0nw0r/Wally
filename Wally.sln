@@ -1,0 +1,72 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Wally", "Wally\Wally.vcxproj", "{73346545-9409-4C1D-BC10-CC0AE3738B5E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Wally-CodeBase", "Wally-CodeBase\Wally-CodeBase.vcxproj", "{E704F903-A9BA-4BE9-9069-B2833ACF0DAF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		config.json = config.json
+		gen_config.py = gen_config.py
+		Readme.md = Readme.md
+		Wally.png = Wally.png
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Wally-Dll", "Wally-Dll\Wally-Dll.vcxproj", "{2F65C914-46A7-4700-8978-E6885001EF19}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E704F903-A9BA-4BE9-9069-B2833ACF0DAF} = {E704F903-A9BA-4BE9-9069-B2833ACF0DAF}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TestApp", "TestApp\TestApp.vcxproj", "{4E5C5171-8B9B-4CBA-B94E-592D4B4F41CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73346545-9409-4C1D-BC10-CC0AE3738B5E}.Debug|x64.ActiveCfg = Debug|x64
+		{73346545-9409-4C1D-BC10-CC0AE3738B5E}.Debug|x64.Build.0 = Debug|x64
+		{73346545-9409-4C1D-BC10-CC0AE3738B5E}.Debug|x86.ActiveCfg = Debug|Win32
+		{73346545-9409-4C1D-BC10-CC0AE3738B5E}.Debug|x86.Build.0 = Debug|Win32
+		{73346545-9409-4C1D-BC10-CC0AE3738B5E}.Release|x64.ActiveCfg = Release|x64
+		{73346545-9409-4C1D-BC10-CC0AE3738B5E}.Release|x64.Build.0 = Release|x64
+		{73346545-9409-4C1D-BC10-CC0AE3738B5E}.Release|x86.ActiveCfg = Release|Win32
+		{73346545-9409-4C1D-BC10-CC0AE3738B5E}.Release|x86.Build.0 = Release|Win32
+		{E704F903-A9BA-4BE9-9069-B2833ACF0DAF}.Debug|x64.ActiveCfg = Debug|x64
+		{E704F903-A9BA-4BE9-9069-B2833ACF0DAF}.Debug|x64.Build.0 = Debug|x64
+		{E704F903-A9BA-4BE9-9069-B2833ACF0DAF}.Debug|x86.ActiveCfg = Debug|Win32
+		{E704F903-A9BA-4BE9-9069-B2833ACF0DAF}.Debug|x86.Build.0 = Debug|Win32
+		{E704F903-A9BA-4BE9-9069-B2833ACF0DAF}.Release|x64.ActiveCfg = Release|x64
+		{E704F903-A9BA-4BE9-9069-B2833ACF0DAF}.Release|x64.Build.0 = Release|x64
+		{E704F903-A9BA-4BE9-9069-B2833ACF0DAF}.Release|x86.ActiveCfg = Release|Win32
+		{E704F903-A9BA-4BE9-9069-B2833ACF0DAF}.Release|x86.Build.0 = Release|Win32
+		{2F65C914-46A7-4700-8978-E6885001EF19}.Debug|x64.ActiveCfg = Debug|x64
+		{2F65C914-46A7-4700-8978-E6885001EF19}.Debug|x64.Build.0 = Debug|x64
+		{2F65C914-46A7-4700-8978-E6885001EF19}.Debug|x86.ActiveCfg = Debug|Win32
+		{2F65C914-46A7-4700-8978-E6885001EF19}.Debug|x86.Build.0 = Debug|Win32
+		{2F65C914-46A7-4700-8978-E6885001EF19}.Release|x64.ActiveCfg = Release|x64
+		{2F65C914-46A7-4700-8978-E6885001EF19}.Release|x64.Build.0 = Release|x64
+		{2F65C914-46A7-4700-8978-E6885001EF19}.Release|x86.ActiveCfg = Release|Win32
+		{2F65C914-46A7-4700-8978-E6885001EF19}.Release|x86.Build.0 = Release|Win32
+		{4E5C5171-8B9B-4CBA-B94E-592D4B4F41CB}.Debug|x64.ActiveCfg = Debug|x64
+		{4E5C5171-8B9B-4CBA-B94E-592D4B4F41CB}.Debug|x64.Build.0 = Debug|x64
+		{4E5C5171-8B9B-4CBA-B94E-592D4B4F41CB}.Debug|x86.ActiveCfg = Debug|Win32
+		{4E5C5171-8B9B-4CBA-B94E-592D4B4F41CB}.Debug|x86.Build.0 = Debug|Win32
+		{4E5C5171-8B9B-4CBA-B94E-592D4B4F41CB}.Release|x64.ActiveCfg = Release|x64
+		{4E5C5171-8B9B-4CBA-B94E-592D4B4F41CB}.Release|x64.Build.0 = Release|x64
+		{4E5C5171-8B9B-4CBA-B94E-592D4B4F41CB}.Release|x86.ActiveCfg = Release|Win32
+		{4E5C5171-8B9B-4CBA-B94E-592D4B4F41CB}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7CC2915-6735-4849-8312-8647F4C1B630}
+	EndGlobalSection
+EndGlobal

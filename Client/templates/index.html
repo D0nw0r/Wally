@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Admin Panel - Build Configurator</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-gray-200 min-h-screen flex flex-col md:flex-row overflow-hidden">
+	<nav
+		class="bg-gray-800 w-full md:w-56 p-6 flex md:flex-col items-center md:items-start space-x-4 md:space-x-0 md:space-y-6">
+		<h2 class="text-sky-400 font-extrabold text-xl select-none">Wally Builder</h2>
+		<a href="#"
+			class="text-gray-400 font-semibold px-3 py-2 rounded-md hover:bg-sky-500 hover:text-gray-900 md:w-full md:text-left md:rounded-md md:px-4 md:py-3 md:font-semibold md:bg-sky-500 md:text-gray-900">Configure</a>
+		<a href="#"
+			class="text-gray-400 font-semibold px-3 py-2 rounded-md hover:bg-sky-500 hover:text-gray-900 md:w-full md:text-left md:rounded-md md:px-4 md:py-3">Build
+			History</a>
+		<a href="#"
+			class="text-gray-400 font-semibold px-3 py-2 rounded-md hover:bg-sky-500 hover:text-gray-900 md:w-full md:text-left md:rounded-md md:px-4 md:py-3">Settings</a>
+		<a href="#"
+			class="text-gray-400 font-semibold px-3 py-2 rounded-md hover:bg-sky-500 hover:text-gray-900 md:w-full md:text-left md:rounded-md md:px-4 md:py-3">Help</a>
+	</nav>
+
+	<main class="flex-grow overflow-y-auto p-6 md:p-12">
+		<h1 class="text-sky-400 font-extrabold text-3xl mb-8">Configure Your Build</h1>
+		<form method="POST" action="/build" class="max-w-lg space-y-6">
+			<div>
+				<label for="delay-exec"
+					class="block mb-2 text-sm font-semibold uppercase tracking-wide text-gray-400">Delay
+					Execution</label>
+				<select name="delay-exec" id="delay-exec" required onchange="toggleDelayInput(this)"
+					class="w-full px-3 py-2 rounded-md bg-gray-700 text-gray-200 focus:outline-none focus:ring-2 focus:ring-sky-400">
+					<option value="" disabled selected>Select option</option>
+					<option value="true">ON</option>
+					<option value="false">OFF</option>
+				</select>
+				<div id="delay-seconds-wrapper" class="hidden">
+					<label for="delay-seconds"
+						class="block mb-2 text-sm font-semibold uppercase tracking-wide text-gray-400 mt-4">
+						Delay (seconds)
+					</label>
+					<input type="number" name="delay-seconds" id="delay-seconds"
+						class="w-full px-3 py-2 rounded-md bg-gray-700 text-gray-200 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-sky-400"
+						placeholder="Enter delay in seconds" min="0" />
+				</div>
+
+			</div>
+
+			<div>
+				<label for="feature2"
+					class="block mb-2 text-sm font-semibold uppercase tracking-wide text-gray-400">Feature 2</label>
+				<select name="feature2" id="feature2" required
+					class="w-full px-3 py-2 rounded-md bg-gray-700 text-gray-200 focus:outline-none focus:ring-2 focus:ring-sky-400">
+					<option value="" disabled selected>Select option</option>
+					<option value="ON">ON</option>
+					<option value="OFF">OFF</option>
+				</select>
+			</div>
+
+			<div>
+				<label for="feature3"
+					class="block mb-2 text-sm font-semibold uppercase tracking-wide text-gray-400">Feature 3 (Text
+					input)</label>
+				<input type="text" id="feature3" name="feature3" placeholder="Enter extra feature"
+					class="w-full px-3 py-2 rounded-md bg-gray-700 text-gray-200 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-sky-400" />
+			</div>
+
+			<button type="submit"
+				class="mt-6 bg-sky-500 hover:bg-sky-600 text-gray-900 font-bold py-3 px-6 rounded-md transition-colors duration-300">Build</button>
+		</form>
+	</main>
+</body>
+<script>
+	function toggleDelayInput(selectEl) {
+		const wrapper = document.getElementById('delay-seconds-wrapper');
+		if (selectEl.value === 'true') {
+			wrapper.classList.remove('hidden');
+		} else {
+			wrapper.classList.add('hidden');
+		}
+	}
+</script>
+
+</html>
